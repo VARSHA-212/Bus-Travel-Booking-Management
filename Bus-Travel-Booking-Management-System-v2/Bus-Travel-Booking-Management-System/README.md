@@ -59,9 +59,6 @@ The application maps to the existing table `BusBookings` and its exact column na
 
 ## API
 
-Base path: `/api/v1/bus-bookings`<img width="1600" height="847" alt="WhatsApp Image 2026-12-04 at 11 19 50 AM (1)" src="https://github.com/user-attachments/assets/914ce30d-9e35-4cfd-aded-b5cc40741cd2" />
-<img width="1600" height="849" alt="WhatsApp Image 2026-12-04 at 11 19 50 AM (3)" src="https://github.com/user-attachments/assets/83a88d07-2c52-4f8e-9103-7ab6c8dfd986" />
-<img width="1600" height="804" alt="WhatsApp Image 2026-12-04 at 11 19 50 AM (2)" src="https://github.com/user-attachments/assets/53d34790-4185-4c91-91c9-fdf336c402aa" />
 
 
 | Method | Endpoint | Description |
