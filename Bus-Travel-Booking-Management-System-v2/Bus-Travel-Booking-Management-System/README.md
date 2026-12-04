@@ -59,7 +59,10 @@ The application maps to the existing table `BusBookings` and its exact column na
 
 ## API
 
-Base path: `/api/v1/bus-bookings`
+Base path: `/api/v1/bus-bookings`<img width="1600" height="847" alt="WhatsApp Image 2026-12-04 at 11 19 50 AM (1)" src="https://github.com/user-attachments/assets/914ce30d-9e35-4cfd-aded-b5cc40741cd2" />
+<img width="1600" height="849" alt="WhatsApp Image 2026-12-04 at 11 19 50 AM (3)" src="https://github.com/user-attachments/assets/83a88d07-2c52-4f8e-9103-7ab6c8dfd986" />
+<img width="1600" height="804" alt="WhatsApp Image 2026-12-04 at 11 19 50 AM (2)" src="https://github.com/user-attachments/assets/53d34790-4185-4c91-91c9-fdf336c402aa" />
+
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -71,3 +74,18 @@ Base path: `/api/v1/bus-bookings`
 | GET | `/reports/route?source=...&dest=...` | Search by route |
 | GET | `/reports/date?travelDate=YYYY-MM-DD` | Search by date |
 | GET | `/reports/passenger?passengerName=...` | Search by passenger |
+
+
+
+<img width="1600" height="847" alt="WhatsApp Image 2026-12-04 at 11 19 50 AM (1)" src="https://github.com/user-attachments/assets/852c942c-e548-4016-af51-2dbb6b86d606" />
+
+<img width="1600" height="804" alt="WhatsApp Image 2026-12-04 at 11 19 50 AM (2)" src="https://github.com/user-attachments/assets/6651ad5e-5540-4bc1-a983-7624c9c67105" />
+
+
+<img width="1600" height="849" alt="WhatsApp Image 2026-12-04 at 11 19 50 AM (3)" src="https://github.com/user-attachments/assets/64ad1dc5-1b25-40b3-89f5-fd5ff24eeab7" />
+
+
+<img width="1600" height="851" alt="WhatsApp Image 2026-12-04 at 11 19 50 AM (4)" src="https://github.com/user-attachments/assets/d21e7cd8-3e9a-4456-bae4-4a6f63db5673" />
+
+
+<img width="1600" height="842" alt="WhatsApp Image 2026-12-04 at 11 19 50 AM (5)" src="https://github.com/user-attachments/assets/1155304c-4863-4d2a-a433-3e7175d293e5" />
