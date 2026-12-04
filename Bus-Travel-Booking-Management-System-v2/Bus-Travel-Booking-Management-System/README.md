@@ -18,9 +18,12 @@ The application maps to the existing table `BusBookings` and its exact column na
 ## Configure and run on Windows (PowerShell)
 
 1. Install JDK 17 or later, Maven, and MySQL 8.
-2. Make sure MySQL is running and the `bus_booking_db` database exists.
-3. Open this project folder in VS Code or STS.
-4. In the VS Code PowerShell terminal, set your MySQL password for this terminal session (do not put it in source control):
+2. Make sure MySQL is running and the bus_booking_db database exist
+3. Open Eclipse / Spring Tool Suite (STS).
+4. Go to File → Import → Maven → Existing Maven Projects.
+5. Click Browse, select your project folder, and click Finish.
+6. Open src/main/resources/application.properties.
+7. Configure your MySQL connection:
 
    ```powershell
    $env:DB_PASSWORD = Read-Host "Enter your MySQL root password" -AsSecureString | ConvertFrom-SecureString
